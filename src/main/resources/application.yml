@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: employeeperformancemanagement
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/employeeperformancemanagementsystem
+    username: root
+    password: Akie1996
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+
+server:
+  port: 8080
